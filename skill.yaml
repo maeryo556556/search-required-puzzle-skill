@@ -1,0 +1,5 @@
+name: "search_required_puzzle_creation"
+title: "要検索謎解きの作成"
+description: "検索しないと知らない知識を必要とする謎解き問題を作成し、条件に照らして自己評価するときに使う。"
+category: "Work and knowledge"
+include_in_prompt: false
